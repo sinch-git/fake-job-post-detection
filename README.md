@@ -14,6 +14,7 @@ The project uses a dataset containing job advertisements to train a machine lear
 - Python
 - Machine Learning
 - HTML
+- Flask
 - Kaggle Dataset
 
 ## Project Structure
